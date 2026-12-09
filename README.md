@@ -32,7 +32,8 @@ KPI or Action: Submits email address > form_submit GA4 Event name > Custom Event
 2. Active conversion tracking, classified as key events.
 3. Used GTM preview mode and GA4 DebugView to visually verify data packets arriving instantly with no delay.
 
-Note: I originally mapped out a window.datalayer.push framework for the lead form. But, due to the static hosting constraints
+# Note: 
+I originally mapped out a window.datalayer.push framework for the lead form. But, due to the static hosting constraints
 of GitHub Pages, the async execution was conflicting with the browser session and dropping packets.
 To stabilize the page layout I included "onsubmit=return false;" and tracked the click element instead. 
 It taught me that data accuracy matters more than complex code.
